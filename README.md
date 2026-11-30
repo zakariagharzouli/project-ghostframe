@@ -8,6 +8,13 @@ Ghostframe is an open-source Residual Labs project about recovering useful motio
 
 [Visual walkthrough and logos](https://github.com/zakariagharzouli/project-ghostframe/tree/main/docs/media) · [GFS2 preprint and reproducibility files](https://zenodo.org/records/24490921)
 
+## Try Ghostframe Replay
+
+1. Download `ghostframe-replay.html` from the [release assets](https://github.com/zakariagharzouli/project-ghostframe/releases/tag/v0.1.1) and open it in your browser.
+2. Click **Lire la séquence** to replay the built-in bug report. The reader overlays the click markers and notes on the screenshot.
+
+The standalone demo requires no account. The JPEG carries the steps in a visible strip of pixels. Replay needs that strip to recover the sequence.
+
 ## Install and try
 
 | Distribution | Use it for | Requirements |
