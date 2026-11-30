@@ -8,6 +8,13 @@
 
 [Présentation illustrée et logos](docs/media/README.md) · [Prépublication GFS2 et fichiers de reproduction](https://zenodo.org/records/24490921)
 
+## Essayer Ghostframe Replay
+
+1. Téléchargez `ghostframe-replay.html` dans les [fichiers de la version](https://github.com/zakariagharzouli/project-ghostframe/releases/tag/v0.1.1) et ouvrez-le dans votre navigateur.
+2. Cliquez sur **Lire la séquence** pour rejouer le signalement d’exemple. Le lecteur superpose les repères et les notes à la capture.
+
+La démo autonome fonctionne sans compte. Le JPEG transporte les étapes dans une bande de pixels visible. Replay a besoin de cette bande pour récupérer la séquence.
+
 ## Installation
 
 | Format | Utilisation | Prérequis |
