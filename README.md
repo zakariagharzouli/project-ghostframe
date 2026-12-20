@@ -96,3 +96,9 @@ For distribution builds, `npm pack` creates the npm archive. Use `python -m pip 
 The [release guide](docs/release.md#english) lists the registry setup and install commands for published packages.
 
 [MIT license](LICENSE).
+
+## Maker
+
+Ghostframe Replay is built by [Residual Labs](https://residual-labs.fr/ghostframe), an engineering lab based in Moissy-Cramayel, France.
+Residual Labs builds websites, business software and AI automations for companies: [residual-labs.fr](https://residual-labs.fr).
+
